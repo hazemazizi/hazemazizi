@@ -4,7 +4,7 @@
 
 # Hey, I'm Hazem Azizi 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=Software+engineer+from+Tunis+%F0%9F%87%B9%F0%9F%87%B3;Java+%C2%B7+Spring+Boot+%C2%B7+Microservices;Angular+%C2%B7+TypeScript+%C2%B7+Python;Looking+for+my+first+full-time+role+%F0%9F%9A%80" alt="Typing intro" />
+**Software engineer in Tunis. Java, Spring Boot and Angular.**
 
 <a href="https://www.linkedin.com/in/azizi-hazem-60aa3825b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:hazem.azizi@esprit.tn"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -13,9 +13,9 @@
 
 ## 💻 About me
 
-I'm a software engineer, freshly graduated from **ESPRIT** (2026). I like building backend systems that hold
-up under real use, clean frontends people enjoy using, and small tools that save me time. Lately that means
-microservices with Spring Cloud and AI-powered tools that do real work.
+I graduated from **ESPRIT** in 2026. I like building backend systems that hold up under real use, clean
+frontends people enjoy using, and small tools that save me time. Lately that means microservices with
+Spring Cloud, and AI tools that do real work instead of demos.
 
 ## 🚀 What I've been building
 
@@ -34,32 +34,30 @@ and when one times out it moves on to the next. Private for now.
 **[FPS Python Shooter](https://github.com/hazemazizi/FPS-python-shooter)**: a 3D shooter in Python with
 Pygame and PyOpenGL, with three weapons and three enemy types.
 
-## 🛠 Tech I work with
+## 🛠 What I work with
 
 <p>
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
 <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
-<img src="https://img.shields.io/badge/Spring_Cloud-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring Cloud" />
 <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-<img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" alt="RabbitMQ" />
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
+
+Also: Spring Cloud, RabbitMQ, MongoDB, Git.
 
 ## 🎯 Right now
 
-- 🔨 Finishing **SafetyAlert**
-- 🌍 Open to junior software engineering roles in Tunisia, remotely, or abroad
-- 🎮 Off the keyboard: Albion Online and Path of Exile
+- Finishing **SafetyAlert**
+- Open to junior roles in Tunisia, remote, or abroad, and happy to relocate
+- Off the keyboard: Albion Online and Path of Exile
 
 ---
 
 <div align="center">
 
-**Let's talk:** the fastest way to reach me is <a href="https://www.linkedin.com/in/azizi-hazem-60aa3825b/">LinkedIn</a>.
+The fastest way to reach me is <a href="https://www.linkedin.com/in/azizi-hazem-60aa3825b/">LinkedIn</a>.
 
 </div>
